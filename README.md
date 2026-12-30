@@ -20,3 +20,9 @@ A small React and Vite demo for a fictional learning app.
 ## What I would improve
 
 I would improve keyboard focus when switching pages.
+
+## Screenshots
+
+- [Desktop consent screen](screenshots/desktop-consent.png)
+- [My choices](screenshots/my-choices.png)
+- [Mobile consent screen at 360px](screenshots/mobile-360px.png)
